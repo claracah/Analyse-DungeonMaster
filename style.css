@@ -6,7 +6,7 @@
 }
 
 
-/* Page */
+/* Structure de la page */
 
 body {
     background: linear-gradient(to right, #35173f, #172f5c);
@@ -15,37 +15,24 @@ body {
     margin: 0;
 }
 
-
-/* Haut de page */
-
 header {
     background: linear-gradient(to right, #35173f, #172f5c);
     padding: 80px 7% 35px 7%;
+    position: relative;
 }
-
-
-/* Titre principal */
 
 h1 {
     font-size: 42px;
     font-weight: bold;
     margin: 0;
-
-    /* Place le titre et le logo sur la même ligne */
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
-
-/* Logo Atari ST */
-
 h1 img {
     width: 300px;
 }
-
-
-/* Sous-titre */
 
 header p {
     font-size: 25px;
@@ -53,16 +40,13 @@ header p {
     margin-bottom: 40px;
 }
 
-
-/* Remonte le sous-titre sous le logo */
-
 .header-analyse p,
 .header-experience p {
     margin-top: -100px;
 }
 
 
-/* Boutons */
+/* Boutons de navigation */
 
 .bouton,
 .lien-bas a {
@@ -70,23 +54,13 @@ header p {
     border: 1px solid #77017b;
     padding: 10px;
     text-decoration: none;
-
-    /* Permet de garder la forme du bouton tout en restant sur la même ligne */
     display: inline-block;
-
-    /* Rend l'animation du bouton plus fluide */
     transition: 0.3s;
 }
-
-
-/* Espace entre les boutons du haut */
 
 .bouton {
     margin-right: 20px;
 }
-
-
-/* Animation au survol des boutons */
 
 .bouton:hover,
 .lien-bas a:hover {
@@ -95,9 +69,6 @@ header p {
     border: 3px solid #ffc0f0;
     transform: translateY(-4px);
 }
-
-
-/* Différencie le bouton de la page actuelle */
 
 .actif {
     color: #ff007b;
@@ -114,9 +85,6 @@ main {
     padding-bottom: 60px;
 }
 
-
-/* Titres des parties */
-
 h2 {
     color: #ff007b;
     font-size: 24px;
@@ -125,16 +93,10 @@ h2 {
     margin-bottom: 30px;
 }
 
-
-/* Texte */
-
 p {
     font-size: 17px;
     line-height: 1.6;
 }
-
-
-/* Images */
 
 main img {
     width: 350px;
@@ -143,7 +105,7 @@ main img {
 }
 
 
-/* Image à gauche et texte à droite */
+/* Placement des images */
 
 .image-gauche {
     display: flex;
@@ -153,23 +115,14 @@ main img {
     margin-bottom: 40px;
 }
 
-
-/* Image à droite et texte à gauche */
-
 .image-droite {
     display: flex;
-
-    /* Inverse l'ordre des éléments pour placer l'image à droite */
     flex-direction: row-reverse;
-
     align-items: center;
     gap: 40px;
     margin-top: 30px;
     margin-bottom: 40px;
 }
-
-
-/* Grande image des mains des héros */
 
 .image-large {
     text-align: center;
@@ -180,9 +133,6 @@ main img {
 .image-large img {
     width: 90%;
 }
-
-
-/* Grande image de l'équipe */
 
 .image-equipe {
     text-align: center;
@@ -195,27 +145,18 @@ main img {
 }
 
 
-/* Légendes */
+/* Légendes et sources */
 
 .legende {
     color: #df4aa5;
     font-size: 15px;
 }
 
-
-/* Sources */
-
 .sources a {
     color: #df4aa5;
-
-    /* Affiche chaque source sur une nouvelle ligne */
     display: block;
-
     margin-bottom: 10px;
 }
-
-
-/* Bouton en bas de page */
 
 .lien-bas {
     margin-top: 60px;
@@ -237,18 +178,75 @@ footer p {
 }
 
 
-/* ---------------- VERSION TÉLÉPHONE ---------------- */
+/* Bouton de changement de thème */
+
+button.bouton {
+    background: transparent;
+    font-family: "Oswald";
+    cursor: pointer;
+}
+
+#boutonTheme {
+    position: absolute;
+    top: 25px;
+    right: 7%;
+    margin-right: 0;
+    font-size: 12px;
+    padding: 6px 10px;
+}
+
+
+/* Couleurs du mode clair */
+
+body.mode-clair,
+header.mode-clair,
+footer.mode-clair {
+    background: linear-gradient(to right, #ffc4e4, #ba1bcf);
+    color: #281a35;
+}
+
+.mode-clair h2 {
+    color: #9b0057;
+}
+
+.mode-clair .bouton,
+.mode-clair .lien-bas a {
+    color: #9b0057;
+    border-color: #9b0057;
+}
+
+.mode-clair .bouton:hover,
+.mode-clair .lien-bas a:hover {
+    background-color: #9b0057;
+    color: white;
+}
+
+.mode-clair .legende {
+    color: #0d2075;
+    font-weight: 500;
+}
+
+.mode-clair .sources a {
+    color: #1e3492;
+    text-decoration: underline;
+}
+
+.mode-clair main img {
+    border-color: #35173f;
+}
+
+footer.mode-clair p {
+    color: #281a35;
+}
+
+
+/* Adaptation sur téléphone */
 
 @media (max-width: 600px) {
-
-    /* Haut de page */
 
     header {
         padding: 40px 6% 30px 6%;
     }
-
-
-    /* Titre et logo passent l'un sous l'autre */
 
     h1 {
         font-size: 32px;
@@ -261,17 +259,11 @@ footer p {
         margin: auto;
     }
 
-
-    /* Sous-titre */
-
     .header-analyse p,
     .header-experience p {
         margin-top: -50px;
         font-size: 18px;
     }
-
-
-    /* Boutons du menu */
 
     .bouton {
         display: inline-block;
@@ -280,8 +272,10 @@ footer p {
         font-size: 14px;
     }
 
-
-    /* Contenu */
+    #boutonTheme {
+        top: 10px;
+        right: 6%;
+    }
 
     main {
         width: 88%;
@@ -295,16 +289,10 @@ footer p {
         font-size: 16px;
     }
 
-
-    /* Les images et les textes passent l'un sous l'autre */
-
     .image-gauche,
     .image-droite {
         display: block;
     }
-
-
-    /* Images adaptées à la largeur du téléphone */
 
     main img {
         width: 100%;
