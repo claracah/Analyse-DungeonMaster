@@ -1,34 +1,45 @@
-// Sélection du bouton
+// Sélection du bouton et des éléments
 
 let boutonTheme = document.getElementById("boutonTheme");
-
-// Sélection des éléments qui vont changer de couleur
-
 let elements = document.querySelectorAll("body, header, footer");
 
-// Le site est en mode sombre au départ
-
 let modeClair = false;
+
+
+// Récupération du thème enregistré
+
+if (localStorage.getItem("modeClair") === "true") {
+
+    modeClair = true;
+
+    elements.forEach(function (element) {
+        element.classList.add("mode-clair");
+    });
+
+    boutonTheme.innerHTML = "MODE SOMBRE";
+}
 
 
 // Changement de thème au clic
 
 boutonTheme.addEventListener("click", function () {
 
-    // Ajouter ou retirer la classe mode-clair
-
     elements.forEach(function (element) {
         element.classList.toggle("mode-clair");
     });
 
-    // Modifier le texte du bouton
-
     if (modeClair === false) {
+
         modeClair = true;
         boutonTheme.innerHTML = "MODE SOMBRE";
 
     } else {
+
         modeClair = false;
         boutonTheme.innerHTML = "MODE CLAIR";
     }
+
+    // Sauvegarde du thème choisi
+
+    localStorage.setItem("modeClair", modeClair);
 });
