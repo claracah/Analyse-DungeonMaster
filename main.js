@@ -1,4 +1,3 @@
-// Sélection du bouton et des éléments
 
 let boutonTheme = document.getElementById("boutonTheme");
 let elements = document.querySelectorAll("body, header, footer");
