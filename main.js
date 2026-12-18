@@ -68,3 +68,30 @@ boutonMenu.addEventListener("click", function () {
         boutonMenu.innerHTML = "☰ MENU";
     }
 });
+
+
+// Sélection des onglets
+
+let boutonsTabs = document.querySelectorAll(".boutonTab");
+let contenusTabs = document.querySelectorAll(".contenuTab");
+
+
+// Changement d'onglet
+
+function afficherTab(numero) {
+
+    // Masquer les contenus
+
+    contenusTabs.forEach(function (contenu) {
+        contenu.classList.remove("visible");
+    });
+
+    boutonsTabs.forEach(function (bouton) {
+        bouton.classList.remove("actif");
+    });
+
+    // Afficher l'onglet sélectionné
+
+    contenusTabs[numero].classList.add("visible");
+    boutonsTabs[numero].classList.add("actif");
+}

@@ -329,6 +329,44 @@ footer.mode-clair p {
 }
 
 
+/* Onglets */
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tabs .bouton {
+    margin-right: 0;
+}
+
+
+/* Contenus masqués */
+
+.contenuTab {
+    visibility: hidden;
+    height: 0;
+    overflow: hidden;
+    transform: translateY(30px);
+    transition: transform 0.4s;
+}
+
+
+/* Contenu de l'onglet sélectionné */
+
+.contenuTab.visible {
+    visibility: visible;
+    height: auto;
+    overflow: visible;
+    transform: translateY(0);
+}
+
+.contenuTab h2 {
+    margin-top: 20px;
+}
+
 /* Adaptation sur téléphone */
 
 @media (max-width: 600px) {
