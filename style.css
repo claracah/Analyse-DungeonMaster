@@ -215,6 +215,12 @@ footer.mode-clair {
     border-color: #9b0057;
 }
 
+.mode-clair .bouton.actif {
+    color: #0d2075;
+    border-color: #0d2075;
+    font-weight: bold;
+}
+
 .mode-clair .bouton:hover,
 .mode-clair .lien-bas a:hover {
     background-color: #9b0057;
