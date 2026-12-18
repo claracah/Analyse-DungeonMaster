@@ -227,6 +227,18 @@ footer.mode-clair {
     color: white;
 }
 
+.mode-clair #boutonTheme {
+    color: #0d2075;
+    background-color: #ba1bcf;
+    border-color: #0d2075;
+}
+
+.mode-clair #boutonTheme:hover {
+    color: white;
+    background-color: #0d2075;
+    border-color: #9d8cff;
+}
+
 .mode-clair .legende {
     color: #0d2075;
     font-weight: 500;
@@ -300,13 +312,20 @@ footer.mode-clair p {
 
 /* Menu en mode clair */
 
-.mode-clair #menuLateral,
-.mode-clair #boutonMenu {
+.mode-clair #menuLateral {
     background-color: #ffc4e4;
 }
 
+.mode-clair #boutonMenu {
+    color: #0d2075;
+    background-color: #ffc4e4;
+    border-color: #0d2075;
+}
+
 .mode-clair #boutonMenu:hover {
-    background-color: #9b0057;
+    color: white;
+    background-color: #0d2075;
+    border-color: #9d8cff;
 }
 
 
