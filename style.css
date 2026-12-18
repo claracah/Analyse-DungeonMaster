@@ -145,6 +145,17 @@ main img {
 }
 
 
+/* Illustration personnelle */
+
+.image-droite .image-moi {
+    width: 45%;
+    flex-shrink: 0;
+    height: auto;
+    border: none;
+    border-radius: 0;
+}
+
+
 /* Légendes et sources */
 
 .legende {
@@ -236,7 +247,7 @@ footer.mode-clair {
 .mode-clair #boutonTheme:hover {
     color: white;
     background-color: #0d2075;
-    border-color: #9d8cff;
+    border-color: #ffc4e4;
 }
 
 .mode-clair .legende {
@@ -276,7 +287,7 @@ footer.mode-clair p {
 }
 
 
-/* Menu latéral fermé */
+/* Menu latéral */
 
 #menuLateral {
     position: fixed;
@@ -294,9 +305,6 @@ footer.mode-clair p {
     overflow: auto;
     z-index: 10;
 }
-
-
-/* Animation d'ouverture */
 
 #menuLateral.ouvert {
     visibility: visible;
@@ -325,7 +333,7 @@ footer.mode-clair p {
 .mode-clair #boutonMenu:hover {
     color: white;
     background-color: #0d2075;
-    border-color: #9d8cff;
+    border-color: #ffc4e4;
 }
 
 
@@ -343,7 +351,7 @@ footer.mode-clair p {
 }
 
 
-/* Contenus masqués */
+/* Contenus des onglets */
 
 .contenuTab {
     visibility: hidden;
@@ -352,9 +360,6 @@ footer.mode-clair p {
     transform: translateY(30px);
     transition: transform 0.4s;
 }
-
-
-/* Contenu de l'onglet sélectionné */
 
 .contenuTab.visible {
     visibility: visible;
@@ -365,6 +370,16 @@ footer.mode-clair p {
 
 .contenuTab h2 {
     margin-top: 20px;
+}
+
+.image-moi-fin {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto 0;
+    border: none;
+    border-radius: 0;
 }
 
 /* Adaptation sur téléphone */
@@ -432,6 +447,10 @@ footer.mode-clair p {
 
     .image-large img,
     .image-equipe img {
+        width: 100%;
+    }
+
+    .image-droite .image-moi {
         width: 100%;
     }
 }

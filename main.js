@@ -2,6 +2,7 @@
 
 let boutonTheme = document.getElementById("boutonTheme");
 let elements = document.querySelectorAll("body, header, footer");
+let logo = document.querySelector("h1 img");
 
 let modeClair = false;
 
@@ -17,6 +18,7 @@ if (localStorage.getItem("modeClair") === "true") {
     });
 
     boutonTheme.innerHTML = "MODE SOMBRE";
+    logo.src = "Images/Logo Mode Clair.png";
 }
 
 
@@ -32,11 +34,13 @@ boutonTheme.addEventListener("click", function () {
 
         modeClair = true;
         boutonTheme.innerHTML = "MODE SOMBRE";
+        logo.src = "Images/Logo Mode Clair.png";
 
     } else {
 
         modeClair = false;
         boutonTheme.innerHTML = "MODE CLAIR";
+        logo.src = "Images/Logo Mode Sombre.png";
     }
 
     localStorage.setItem("modeClair", modeClair);
@@ -80,8 +84,6 @@ let contenusTabs = document.querySelectorAll(".contenuTab");
 
 function afficherTab(numero) {
 
-    // Masquer les contenus
-
     contenusTabs.forEach(function (contenu) {
         contenu.classList.remove("visible");
     });
@@ -89,8 +91,6 @@ function afficherTab(numero) {
     boutonsTabs.forEach(function (bouton) {
         bouton.classList.remove("actif");
     });
-
-    // Afficher l'onglet sélectionné
 
     contenusTabs[numero].classList.add("visible");
     boutonsTabs[numero].classList.add("actif");
