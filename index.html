@@ -1,19 +1,12 @@
 <!doctype html>
-
 <html lang="fr">
 
 <head>
-
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <link rel="stylesheet" href="style.css" />
-
     <title>Dungeon Master</title>
-
 </head>
-
 
 <body>
 
@@ -22,28 +15,27 @@
     <header class="header-analyse">
 
         <h1>
-    DUNGEON MASTER
-    <img src="Images/Logo_d_immobilier_avec_carré_bleu_et_blanc__2_-removebg-preview.png" alt="Atari ST" />
-      </h1>
-        
+            DUNGEON MASTER
+            <img src="Images/Logo_d_immobilier_avec_carré_bleu_et_blanc__2_-removebg-preview.png" alt="Atari ST" />
+        </h1>
 
-        <p>
-            PRÉSENTATION DU JEU QUI A MARQUÉ L'HISTOIRE DU RPG
-        </p>
+        <p>PRÉSENTATION DU JEU QUI A MARQUÉ L'HISTOIRE DU RPG</p>
 
-        <a class="bouton actif" href="index.html">ANALYSE</a>
+        <!-- Menu de navigation -->
 
-        <a class="bouton" href="experience.html">MON EXPÉRIENCE</a>
+        <button class="bouton" id="boutonMenu">☰ MENU</button>
+
+        <nav id="menuLateral">
+            <a class="bouton actif" href="index.html">ANALYSE</a>
+            <a class="bouton" href="experience.html">MON EXPÉRIENCE</a>
+        </nav>
 
         <button class="bouton" id="boutonTheme">MODE CLAIR</button>
 
     </header>
 
 
-    <!-- Contenu du site -->
-
     <main>
-
 
         <!-- Histoire -->
 
@@ -251,51 +243,43 @@
 
         <h2>LES CHAMPIONS... ET LA STRATÉGIE</h2>
 
+        <div class="image-droite">
 
-<!-- Petite image des 4 héros à droite -->
+            <div>
 
-<div class="image-droite">
+                <img
+                    src="Images/Capture d'écran 2026-09-22 220126.png"
+                    alt="Les quatre Champions"
+                />
 
-    <div>
+                <p class="legende">
+                    Disposition des quatre Champions dans l'interface.
+                </p>
 
-        <img
-            src="Images/Capture d'écran 2026-09-22 220126.png"
-            alt="Les quatre Champions"
-        />
+            </div>
 
-        <p class="legende">
-            Disposition des quatre Champions dans l'interface.
-        </p>
+            <div>
 
-    </div>
+                <p>
+                    En haut à droite, les quatre personnages ont rapidement attiré
+                    mon attention. En expérimentant avec l'interface, j'ai découvert
+                    qu'ils étaient directement manipulables. Les personnages placés
+                    sur la ligne du haut représentent la première ligne, tandis que
+                    ceux placés en dessous sont plus en retrait.
+                </p>
 
+                <p>
+                    Le joueur doit donc réfléchir à la constitution de son équipe.
+                    Les personnages équipés d'armes de courte portée ont intérêt à être
+                    placés devant, tandis que les archers et les mages, plus fragiles
+                    mais capables d'attaquer à distance, trouvent davantage leur place
+                    à l'arrière.
+                </p>
 
-    <!-- Textes à gauche de l'image -->
+            </div>
 
-    <div>
+        </div>
 
-        <p>
-            En haut à droite, les quatre personnages ont rapidement attiré
-            mon attention. En expérimentant avec l'interface, j'ai découvert
-            qu'ils étaient directement manipulables. Les personnages placés
-            sur la ligne du haut représentent la première ligne, tandis que
-            ceux placés en dessous sont plus en retrait.
-        </p>
-
-        <p>
-            Le joueur doit donc réfléchir à la constitution de son équipe.
-            Les personnages équipés d'armes de courte portée ont intérêt à être
-            placés devant, tandis que les archers et les mages, plus fragiles
-            mais capables d'attaquer à distance, trouvent davantage leur place
-            à l'arrière.
-        </p>
-
-    </div>
-
-</div>
-
-
-        <!-- Grande image des mains des héros au milieu -->
 
         <div class="image-large">
 
@@ -310,7 +294,6 @@
 
         </div>
 
-
         <p>
             En haut de l'écran se trouvent également les mains des Champions
             ainsi que leurs jauges de santé, d'endurance et de magie.
@@ -319,42 +302,40 @@
         </p>
 
 
-<!-- Magie à droite -->
+        <!-- Magie -->
 
-<div class="image-droite">
+        <div class="image-droite">
 
-    <div>
+            <div>
 
-        <img
-            src="Images/Capture d'écran 2026-09-22 204050.png"
-            alt="Magie dans Dungeon Master"
-        />
+                <img
+                    src="Images/Capture d'écran 2026-09-22 204050.png"
+                    alt="Magie dans Dungeon Master"
+                />
 
-        <p class="legende">
-            Interface permettant de préparer et lancer les sorts.
-        </p>
+                <p class="legende">
+                    Interface permettant de préparer et lancer les sorts.
+                </p>
 
-    </div>
+            </div>
 
+            <div>
 
-    <!-- Textes à gauche de l'image -->
+                <p>
+                    Sur la droite de l'écran se trouvent les commandes de magie.
+                    Les sorts se préparent en sélectionnant un Champion puis en
+                    entrant les symboles nécessaires.
+                </p>
 
-    <div>
+                <p>
+                    Plusieurs sorts peuvent être préparés avant d'être lancés.
+                    Pour être honnête, je n'ai toujours pas compris comment réussir !
+                </p>
 
-        <p>
-            Sur la droite de l'écran se trouvent les commandes de magie.
-            Les sorts se préparent en sélectionnant un Champion puis en
-            entrant les symboles nécessaires.
-        </p>
+            </div>
 
-        <p>
-            Plusieurs sorts peuvent être préparés avant d'être lancés.
-            Pour être honnête, je n'ai toujours pas compris comment réussir !
-        </p>
+        </div>
 
-    </div>
-
-</div>
 
         <!-- Progression -->
 
@@ -466,132 +447,117 @@
         </p>
 
 
-<!-- Technique -->
+        <!-- Technique -->
 
-<h2>PARLONS TECHNIQUE... CRÉER MALGRÉ LES LIMITES TECHNIQUES</h2>
+        <h2>PARLONS TECHNIQUE... CRÉER MALGRÉ LES LIMITES TECHNIQUES</h2>
 
+        <div class="image-droite">
 
-<!-- Texte à gauche et Atari ST à droite -->
+            <div>
 
-<div class="image-droite">
+                <img src="Images/images.jpg" alt="Atari ST" />
 
-    <div>
+                <p class="legende">
+                    Atari ST, machine sur laquelle Dungeon Master sort en 1987.
+                </p>
 
-        <img
-            src="Images/images.jpg"
-            alt="Atari ST"
-        />
+            </div>
 
-        <p class="legende">
-            Atari ST, machine sur laquelle Dungeon Master sort en 1987.
-        </p>
+            <div>
 
-    </div>
+                <p>
+                    Sur le plan technique, l'équipe a une contrainte : faire tenir
+                    et tourner le jeu sur des machines très limitées, parfois avec
+                    seulement 512 Ko de RAM, et même viser une distribution sur
+                    une simple disquette.
+                </p>
 
+                <p>
+                    Pour y parvenir, l'équipe met en place le Dungeon Construction
+                    Kit. C'est un outil interne qui permet de faciliter la création
+                    des niveaux : produire plus, corriger plus vite et surtout
+                    optimiser le stockage. Tout est optimisé au maximum, notamment
+                    la compression des données et la gestion de la mémoire.
+                    Ils ont réussi à occuper moins de 400 Ko sur disquette.
+                </p>
 
-    <div>
+            </div>
 
-        <p>
-            Sur le plan technique, l'équipe a une contrainte : faire tenir
-            et tourner le jeu sur des machines très limitées, parfois avec
-            seulement 512 Ko de RAM, et même viser une distribution sur
-            une simple disquette.
-        </p>
-
-        <p>
-            Pour y parvenir, l'équipe met en place le Dungeon Construction
-            Kit. C'est un outil interne qui permet de faciliter la création
-            des niveaux : produire plus, corriger plus vite et surtout
-            optimiser le stockage. Tout est optimisé au maximum, notamment
-            la compression des données et la gestion de la mémoire.
-            Ils ont réussi à occuper moins de 400 Ko sur disquette.
-        </p>
-
-    </div>
-
-</div>
+        </div>
 
 
-<!-- Grande image de l'équipe au milieu -->
+        <div class="image-equipe">
 
-<div class="image-equipe">
+            <img
+                src="Images/Capture d'écran 2026-09-22 205444.png"
+                alt="Équipe de développement de Dungeon Master"
+            />
 
-    <img
-        src="Images/Capture d'écran 2026-09-22 205444.png"
-        alt="Équipe de développement de Dungeon Master"
-    />
+            <p class="legende">
+                Équipe de développement et de direction de Dungeon Master.
+            </p>
 
-    <p class="legende">
-        Équipe de développement et de direction de Dungeon Master.
-    </p>
-
-</div>
-
-
-<!-- Texte sous l'image -->
-
-<p>
-    Le projet commence en UCSD Pascal sur Macintosh II, dans la lignée
-    de certains CRPG de l'époque comme Wizardry, mais cette solution
-    est trop lente pour afficher correctement les graphismes en
-    perspective. La pseudo-3D fluide en temps réel est gourmande et
-    l'équipe doit donc trouver une autre solution.
-</p>
-
-<p>
-    C'est alors que Doug Bell apprend le C et réécrit le jeu sur
-    Atari ST. Cela améliore immédiatement les performances.
-</p>
-
-<!-- Son -->
-
-<h2>UNE PUCE SONORE... REPOUSSER LES LIMITES DU SON</h2>
-
-<div class="image-droite">
-
-    <!-- Image à droite -->
-
-    <div>
-
-        <img
-            src="Images/886b64_6a5e167adc39487596f1b4877cb6a9d8~mv2.avif"
-            alt="Puce sonore YM2149"
-        />
-
-        <p class="legende">
-            Puce sonore YM2149 utilisée par l'Atari ST.
-        </p>
-
-    </div>
-
-
-    <!-- Tous les textes à gauche de l'image -->
-
-    <div>
+        </div>
 
         <p>
-            Pour finir, la puce sonore YM2149 de l'Atari ST est surtout
-            conçue pour produire des bips et des sons très simples.
-            D'après mes recherches, pour créer des bruitages particuliers,
-            le jeu monte et baisse le volume extrêmement rapidement.
+            Le projet commence en UCSD Pascal sur Macintosh II, dans la lignée
+            de certains CRPG de l'époque comme Wizardry, mais cette solution
+            est trop lente pour afficher correctement les graphismes en
+            perspective. La pseudo-3D fluide en temps réel est gourmande et
+            l'équipe doit donc trouver une autre solution.
         </p>
 
         <p>
-            Grâce à cette technique, l'oreille entend différents bruitages
-            comme les pas, les portes, les monstres, les attaques ou
-            encore les cris lorsqu'un héros meurt.
+            C'est alors que Doug Bell apprend le C et réécrit le jeu sur
+            Atari ST. Cela améliore immédiatement les performances.
         </p>
 
-        <p>
-            Cette technique n'est pas une invention de l'équipe, mais les
-            développeurs ont exploité au maximum les possibilités de la
-            puce sonore afin de proposer un gameplay plus vivant malgré
-            les limites de la machine.
-        </p>
 
-    </div>
+        <!-- Son -->
 
-</div>
+        <h2>UNE PUCE SONORE... REPOUSSER LES LIMITES DU SON</h2>
+
+        <div class="image-droite">
+
+            <div>
+
+                <img
+                    src="Images/886b64_6a5e167adc39487596f1b4877cb6a9d8~mv2.avif"
+                    alt="Puce sonore YM2149"
+                />
+
+                <p class="legende">
+                    Puce sonore YM2149 utilisée par l'Atari ST.
+                </p>
+
+            </div>
+
+            <div>
+
+                <p>
+                    Pour finir, la puce sonore YM2149 de l'Atari ST est surtout
+                    conçue pour produire des bips et des sons très simples.
+                    D'après mes recherches, pour créer des bruitages particuliers,
+                    le jeu monte et baisse le volume extrêmement rapidement.
+                </p>
+
+                <p>
+                    Grâce à cette technique, l'oreille entend différents bruitages
+                    comme les pas, les portes, les monstres, les attaques ou
+                    encore les cris lorsqu'un héros meurt.
+                </p>
+
+                <p>
+                    Cette technique n'est pas une invention de l'équipe, mais les
+                    développeurs ont exploité au maximum les possibilités de la
+                    puce sonore afin de proposer un gameplay plus vivant malgré
+                    les limites de la machine.
+                </p>
+
+            </div>
+
+        </div>
+
 
         <!-- Conclusion -->
 
@@ -611,55 +577,54 @@
             malgré les limites technologiques de l'époque.
         </p>
 
+
         <!-- Sources -->
 
-<h2>SOURCES...</h2>
+        <h2>SOURCES...</h2>
 
-<div class="sources">
+        <div class="sources">
 
-    <a href="https://crpgaddict.blogspot.com/" target="_blank">
-        The CRPG Addict
-    </a>
+            <a href="https://crpgaddict.blogspot.com/" target="_blank">
+                The CRPG Addict
+            </a>
 
-    <a href="https://www.timeextension.com/features/the-making-of-dungeon-master-a-truly-trailblazing-first-person-rpg" target="_blank">
-        The Making Of: Dungeon Master, A Truly Trailblazing First-Person RPG
-    </a>
+            <a href="https://www.timeextension.com/features/the-making-of-dungeon-master-a-truly-trailblazing-first-person-rpg" target="_blank">
+                The Making Of: Dungeon Master, A Truly Trailblazing First-Person RPG
+            </a>
 
-    <a href="https://fr.wikipedia.org/wiki/Dungeon_Master" target="_blank">
-        Wikipédia — Dungeon Master
-    </a>
+            <a href="https://fr.wikipedia.org/wiki/Dungeon_Master" target="_blank">
+                Wikipédia — Dungeon Master
+            </a>
 
-    <a href="https://www.filfre.net/2015/12/dungeon-master-part-1-the-making-of/" target="_blank">
-        The Digital Antiquarian — Dungeon Master, Part 1: The Making Of
-    </a>
+            <a href="https://www.filfre.net/2015/12/dungeon-master-part-1-the-making-of/" target="_blank">
+                The Digital Antiquarian — Dungeon Master, Part 1: The Making Of
+            </a>
 
-    <a href="https://www.oldies-but-goodies.fr/index.php?page=test&id=316" target="_blank">
-        Oldies But Goodies — Dungeon Master
-    </a>
+            <a href="https://www.oldies-but-goodies.fr/index.php?page=test&id=316" target="_blank">
+                Oldies But Goodies — Dungeon Master
+            </a>
 
-    <a href="https://youtu.be/v6SV1lb-E0g?si=-SRZysaXlK0MGpQW" target="_blank">
-        Vidéo YouTube — Dungeon Master
-    </a>
+            <a href="https://youtu.be/v6SV1lb-E0g?si=-SRZysaXlK0MGpQW" target="_blank">
+                Vidéo YouTube — Dungeon Master
+            </a>
 
-    <a href="https://www.ascii-code.com/fr" target="_blank">
-        ASCII Code
-    </a>
+            <a href="https://www.ascii-code.com/fr" target="_blank">
+                ASCII Code
+            </a>
 
-    <a href="https://playclassic.games/games/role-playing-dos-games-online/play-dungeon-master-online/" target="_blank">
-        PlayClassic — Dungeon Master
-    </a>
+            <a href="https://playclassic.games/games/role-playing-dos-games-online/play-dungeon-master-online/" target="_blank">
+                PlayClassic — Dungeon Master
+            </a>
 
-</div>
+        </div>
 
 
         <!-- Changement de page -->
 
         <div class="lien-bas">
-
             <a href="experience.html">
                 DÉCOUVRIR MON EXPÉRIENCE SUR DUNGEON MASTER
             </a>
-
         </div>
 
     </main>
@@ -668,11 +633,11 @@
     <!-- Pied de page -->
 
     <footer>
-
         <p>ANALYSE RÉALISÉE PAR CLARA CAHOURS DE VIRGILE</p>
-
     </footer>
-<script src="main.js"></script>
+
+    <script src="main.js"></script>
+
 </body>
 
 </html>

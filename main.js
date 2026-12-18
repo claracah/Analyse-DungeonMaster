@@ -1,3 +1,4 @@
+// Sélection des éléments du thème
 
 let boutonTheme = document.getElementById("boutonTheme");
 let elements = document.querySelectorAll("body, header, footer");
@@ -38,7 +39,32 @@ boutonTheme.addEventListener("click", function () {
         boutonTheme.innerHTML = "MODE CLAIR";
     }
 
-    // Sauvegarde du thème choisi
-
     localStorage.setItem("modeClair", modeClair);
+});
+
+
+// Sélection des éléments du menu
+
+let boutonMenu = document.getElementById("boutonMenu");
+let menuLateral = document.getElementById("menuLateral");
+
+let menuOuvert = false;
+
+
+// Ouverture et fermeture du menu
+
+boutonMenu.addEventListener("click", function () {
+
+    menuLateral.classList.toggle("ouvert");
+
+    if (menuOuvert === false) {
+
+        menuOuvert = true;
+        boutonMenu.innerHTML = "× FERMER";
+
+    } else {
+
+        menuOuvert = false;
+        boutonMenu.innerHTML = "☰ MENU";
+    }
 });

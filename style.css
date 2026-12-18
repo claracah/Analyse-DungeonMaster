@@ -196,7 +196,7 @@ button.bouton {
 }
 
 
-/* Couleurs du mode clairrr */
+/* Couleurs du mode clair */
 
 body.mode-clair,
 header.mode-clair,
@@ -240,6 +240,70 @@ footer.mode-clair p {
 }
 
 
+/* Bouton du menu */
+
+#boutonMenu {
+    position: fixed;
+    top: 25px;
+    left: 20px;
+    margin-right: 0;
+    font-size: 12px;
+    padding: 6px 10px;
+    background-color: #35173f;
+    z-index: 11;
+}
+
+#boutonMenu:hover {
+    background-color: #ff007b;
+}
+
+
+/* Menu latéral fermé */
+
+#menuLateral {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px;
+    max-width: 80%;
+    height: 100%;
+    padding: 80px 20px 20px;
+    box-sizing: border-box;
+    background: #35173f;
+    visibility: hidden;
+    transform: translateX(-100%);
+    transition: transform 0.4s, visibility 0.4s;
+    overflow: auto;
+    z-index: 10;
+}
+
+
+/* Animation d'ouverture */
+
+#menuLateral.ouvert {
+    visibility: visible;
+    transform: translateX(0);
+}
+
+#menuLateral .bouton {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 15px;
+}
+
+
+/* Menu en mode clair */
+
+.mode-clair #menuLateral,
+.mode-clair #boutonMenu {
+    background-color: #ffc4e4;
+}
+
+.mode-clair #boutonMenu:hover {
+    background-color: #9b0057;
+}
+
+
 /* Adaptation sur téléphone */
 
 @media (max-width: 600px) {
@@ -275,6 +339,11 @@ footer.mode-clair p {
     #boutonTheme {
         top: 10px;
         right: 6%;
+    }
+
+    #boutonMenu {
+        top: 10px;
+        left: 6%;
     }
 
     main {
