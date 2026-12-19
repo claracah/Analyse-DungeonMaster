@@ -43,6 +43,9 @@ boutonTheme.addEventListener("click", function () {
         logo.src = "Images/Logo Mode Sombre.png";
     }
 
+    // Enregistrement du thème dans le localStorage
+    // doc qui m'a aidé : https://developer.mozilla.org/fr/docs/Web/API/Window/localStorage
+    
     localStorage.setItem("modeClair", modeClair);
 });
 
