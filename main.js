@@ -45,7 +45,7 @@ boutonTheme.addEventListener("click", function () {
 
     // Enregistrement du thème dans le localStorage
     // doc qui m'a aidé : https://developer.mozilla.org/fr/docs/Web/API/Window/localStorage
-    
+
     localStorage.setItem("modeClair", modeClair);
 });
 
@@ -67,12 +67,12 @@ boutonMenu.addEventListener("click", function () {
     if (menuOuvert === false) {
 
         menuOuvert = true;
-        boutonMenu.innerHTML = "× FERMER";
+        boutonMenu.innerHTML = "X FERMER";
 
     } else {
 
         menuOuvert = false;
-        boutonMenu.innerHTML = "☰ MENU";
+        boutonMenu.innerHTML = " ☰ MENU";
     }
 });
 

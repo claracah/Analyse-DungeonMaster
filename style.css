@@ -62,6 +62,10 @@ header p {
     margin-right: 20px;
 }
 
+/* Déplacement horizontal et vertical avec transform
+https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Values/Functions#les_fonctions_de_transformation
+*/
+
 .bouton:hover,
 .lien-bas a:hover {
     color: #ffc0f0;
@@ -272,14 +276,18 @@ footer.mode-clair p {
 /* Bouton du menu */
 
 #boutonMenu {
-    position: fixed; /* Position fixe lorsqu'on défile la page. Lien de la doc qui m'a aidé : https://www.apprendre-html-et-css.com/alignement-des-blocs/positionnement_sticky.html */
+    position: fixed; /* Position fixe lorsqu'on défile la page.
+    https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/position */
+
     top: 25px;
     left: 20px;
     margin-right: 0;
     font-size: 12px;
     padding: 6px 10px;
     background-color: #35173f;
-    z-index: 11; /* le bouton est au-dessus du menu : Lien de la doc : https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/z-index */ 
+
+    z-index: 11; /* Le bouton reste devant le menu.
+    https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/z-index */
 }
 
 #boutonMenu:hover {
@@ -303,7 +311,7 @@ footer.mode-clair p {
     transform: translateX(-100%);
     transition: transform 0.4s, visibility 0.4s;
     overflow: auto;
-    z-index: 10; /* Mettre le menu derrière le bouton du menu */
+    z-index: 10; /* Le menu reste derrière le bouton */
 }
 
 #menuLateral.ouvert {
@@ -381,6 +389,7 @@ footer.mode-clair p {
     border: none;
     border-radius: 0;
 }
+
 
 /* Adaptation sur téléphone */
 
